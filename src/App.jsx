@@ -25,7 +25,7 @@ const App = () => {
   })
   // loading states forfetching products
    const [loading,setLoading]=useState(false)
-   console.log('test');
+   console.log(' new text');
    
   // error  msg state
    const [error,setError]=useState(null)
